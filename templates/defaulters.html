@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Defaulter Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="report-container">
+        <h1>⚠️ Defaulter Report (Attendance < 75%)</h1>
+        <p>Welcome, {{ username }} | 
+           <a href="/">🏠 Home</a> | 
+           <a href="/report">📊 Back to Report</a> | 
+           <a href="/logout">Logout</a></p>
+
+        <table class="report-table">
+            <tr>
+                <th>Roll No</th>
+                <th>Student Name</th>
+                <th>Subject</th>
+                <th>Attendance %</th>
+            </tr>
+            {% for row in records %}
+            <tr class="defaulter">
+                <td>{{ row.roll_no }}</td>
+                <td>{{ row.name }}</td>
+                <td>{{ row.subject_name }}</td>
+                <td>{{ row.attendance_percentage }}%</td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+</body>
+</html>

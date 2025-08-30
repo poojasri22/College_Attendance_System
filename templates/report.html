@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="report-container">
+        <!-- Page Title -->
+        <h1>📊 Attendance Report</h1>
+
+        <!-- Navigation / User Info -->
+        <p>
+            Welcome, {{ username }} | 
+            <a href="/">🏠 Home</a> | 
+            <a href="/defaulters">⚠️ View Defaulters</a> | 
+            <a href="/logout">🚪 Logout</a>
+        </p>
+
+        <!-- Report Table -->
+        <table class="report-table">
+            <tr>
+                <th>Roll No</th>
+                <th>Student Name</th>
+                <th>Subject</th>
+                <th>Total Present</th>
+                <th>Total Classes</th>
+                <th>Attendance %</th>
+            </tr>
+            {% for row in records %}
+            <tr {% if row.attendance_percentage < 75 %} class="defaulter" {% endif %}>
+                <td>{{ row.roll_no }}</td>
+                <td>{{ row.name }}</td>
+                <td>{{ row.subject_name }}</td>
+                <td>{{ row.total_present }}</td>
+                <td>{{ row.total_classes }}</td>
+                <td>{{ row.attendance_percentage }}%</td>
+            </tr>
+            {% endfor %}
+        </table>
+
+        <!-- Extra Links -->
+        <div class="report-actions">
+            <a href="/defaulters" class="btn-warning">⚠️ Show Defaulters</a>
+            <a href="/" class="btn-primary">🏠 Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>

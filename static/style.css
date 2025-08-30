@@ -1,0 +1,224 @@
+/* ========== GLOBAL STYLES ========== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #6a11cb, #2575fc); /* Purple → Blue gradient */
+    color: #fff;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+a {
+    color: #ffeb3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========== LOGIN PAGE ========== */
+.login-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+.login-box h1 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-box button:hover {
+    background: #2980b9;
+}
+
+/* Welcome text on home page */
+.welcome-text {
+    font-size: 20px;
+    font-weight: bold;
+    color: #f1c40f;   /* Yellow-gold */
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+}
+
+/* ========== DASHBOARD PAGE (Admin Attendance) ========== */
+.dashboard {
+    text-align: center;
+    width: 100%;
+    max-width: 650px;
+}
+
+.form-card {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    margin: 20px auto;
+    width: 100%;
+    max-width: 400px;
+    text-align: left;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin: 8px 0 4px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 12px;
+}
+
+/* Buttons (Dashboard + Reports) */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #27ae60;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #219150;
+}
+
+.report-link {
+    margin-top: 15px;
+}
+
+.report-link a {
+    color: #f39c12;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.report-link a:hover {
+    text-decoration: underline;
+}
+
+.welcome {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* ========== REPORT & DEFAULTERS PAGE ========== */
+.report-container {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    width: 90%;
+    max-width: 950px;
+    text-align: center;
+}
+
+.report-table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.report-table th, .report-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.report-table th {
+    background: #3498db;
+    color: white;
+    font-size: 16px;
+}
+
+.report-table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+.report-table tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+.report-table .defaulter {
+    background: #ffcccc !important;
+    color: #b30000;
+    font-weight: bold;
+}
+
+/* Extra buttons below report */
+.report-actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-primary, .btn-warning {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #3498db;
+}
+
+.btn-primary:hover {
+    background: #2980b9;
+}
+
+.btn-warning {
+    background: #e74c3c;
+}
+
+.btn-warning:hover {
+    background: #c0392b;
+}
+

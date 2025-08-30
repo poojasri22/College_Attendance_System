@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Attendance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>My Attendance Report</h1>
+    <p>Welcome, {{ username }} ({{ roll_no }}) | <a href="/logout">Logout</a></p>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Subject</th>
+            <th>Total Present</th>
+            <th>Total Classes</th>
+            <th>Attendance %</th>
+        </tr>
+        {% for row in records %}
+        <tr {% if row.attendance_percentage < 75 %} style="background-color: #1c8342;" {% endif %}>
+            <td>{{ row.subject_name }}</td>
+            <td>{{ row.total_present }}</td>
+            <td>{{ row.total_classes }}</td>
+            <td>{{ row.attendance_percentage }}%</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
